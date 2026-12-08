@@ -5,3 +5,7 @@
 .element::-webkit-scrollbar {
   display: none;
 }
+
+.element {
+  scrollbar-width: none;
+}
